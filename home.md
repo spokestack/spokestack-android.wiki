@@ -1,1 +1,1 @@
-## [Wakeword Detection](wakeword.md)
+* [Wakeword Detection](wakeword)
