@@ -40,3 +40,20 @@ A confidence value for the detection can be computed as the geometric mean of th
 
 #### Phrase Detection
 The output of the wakeword model/smoothing process is a single detected class. However, most wakeword models will consist of a set of multi-word phrases ("hey google", "okay google"). Therefore, the detector must track the sequence of detected keywords and identify phrase matches as they occur. When a keyphrase has been detected, the wakeword detector fires the `activate` event to trigger the subsequent components in the speech pipeline.
+
+### For More Information
+* [hmm keyword spotting](https://pdfs.semanticscholar.org/5be1/67bb082b32242818b9107fab26070dfcd8d2.pdf)
+* [wuw-sr wakeword detection](https://pdfs.semanticscholar.org/0b00/efa192ba2b8e87b0ea02330fe1881ed1457d.pdf)
+* [snowboy dnn wakeword detection](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42537.pdf)
+* [cnn wakeword detection](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43969.pdf)
+* [crnn wakeword detection](https://arxiv.org/pdf/1703.05390.pdf)
+* [lstm wakeword detection](https://diglib.tugraz.at/download.php?id=582ed1a5e0503&location=browse)
+* [attention for wakeword detection](https://arxiv.org/pdf/1803.10916.pdf)
+* [raw audio wakeword detection](https://m.media-amazon.com/images/G/01/amazon.jobs/2017_ASRU_Paper._CB1198675309_.pdf)
+* [wakeword detection power consumption](https://arxiv.org/pdf/1711.00333.pdf)
+* [google speech commands dataset](https://research.googleblog.com/2017/08/launching-speech-commands-dataset.html)
+* [wakeword detector model compression](https://s3-us-west-2.amazonaws.com/amazon.jobs-public-documents/Model_Compression_applied_to_small-_footprint_keyword_spotting.pdf)
+* [wakeword detection on microcontrollers](https://arxiv.org/pdf/1711.07128.pdf)
+* [semi-supervised keyword spotting](http://cs229.stanford.edu/proj2016/report/Mahmoud-KeywordSpottingInArabicSpeech-report.pdf.pdf)
+* [agc for wakeword detection](https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/43289.pdf)
+* [speech processing for machine learning](https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html)
