@@ -42,6 +42,7 @@ A confidence value for the detection can be computed as the geometric mean of th
 The output of the wakeword model/smoothing process is a single detected class. However, most wakeword models will consist of a set of multi-word phrases ("hey google", "okay google"). Therefore, the detector must track the sequence of detected keywords and identify phrase matches as they occur. When a keyphrase has been detected, the wakeword detector fires the `activate` event to trigger the subsequent components in the speech pipeline.
 
 ### For More Information
+* [speech processing for machine learning](https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html)
 * [hmm keyword spotting](https://pdfs.semanticscholar.org/5be1/67bb082b32242818b9107fab26070dfcd8d2.pdf)
 * [wuw-sr wakeword detection](https://pdfs.semanticscholar.org/0b00/efa192ba2b8e87b0ea02330fe1881ed1457d.pdf)
 * [snowboy dnn wakeword detection](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42537.pdf)
@@ -56,4 +57,3 @@ The output of the wakeword model/smoothing process is a single detected class. H
 * [wakeword detection on microcontrollers](https://arxiv.org/pdf/1711.07128.pdf)
 * [semi-supervised keyword spotting](http://cs229.stanford.edu/proj2016/report/Mahmoud-KeywordSpottingInArabicSpeech-report.pdf.pdf)
 * [agc for wakeword detection](https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/43289.pdf)
-* [speech processing for machine learning](https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html)
