@@ -9,9 +9,11 @@ The wakeword detector uses a pretrained tensorflow model to process audio sample
 
 This model would have 4 output classes: `<null>`, `hey`, `okay`, and `google`. A vector of softmax posteriors for these classes are output during every inference pass, so an example output would be the following. Note that the posteriors sum to a total probability of 1.
 
+```[0.70, 0.20, 0.05, 0.05]```
+
 |offset|class|posterior|
 |-|-|-|
-|0|`<null>`|0.7|
-|1|`hey`|0.2|
+|0|`<null>`|0.70|
+|1|`hey`|0.20|
 |2|`okay`|0.05|
 |3|`google`|0.05|
