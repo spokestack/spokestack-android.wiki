@@ -29,7 +29,7 @@ The wakeword detector is responsible for implementing the spokestack trigger int
 First, the wakeword detector must determine whether there is active speech, since the wakeword model is not trained to distinguish speech/non-speech. This is done by using an internal instance of the existing voice activity detector component.
 
 #### Signal Processing
-In order to compute the mel spectrogram, the wakeword detector must maintain a sliding window of audio samples (typically 25ms). The wakeword detector then computes the amplitude Short-Time Fourier Transform (STFT) of this sliding window at each frame stride (typically 10ms, 1024 FFT components). The STFT is then multiplied by the mel filterbank matrix to produce a single mel frame that typically contains 40 components for wakeword detection.
+In order to compute the mel spectrogram, the wakeword detector must maintain a sliding window of audio samples (typically 25ms). The wakeword detector then computes the amplitude Short-Time Fourier Transform (STFT) of this sliding window at each frame stride (typically 10ms, 1024 FFT components, [hann](https://en.wikipedia.org/wiki/Hann_function) window). The STFT is then multiplied by the mel filterbank matrix to produce a single mel frame that typically contains 40 components for wakeword detection.
 
 These frames are then maintained in an asymmetric sliding window (typically 10 future frames and 30 past frames, creating a 40x40 matrix). The sliding window is then passed to the wakeword model during each frame stride to compute the keyword posteriors.
 
