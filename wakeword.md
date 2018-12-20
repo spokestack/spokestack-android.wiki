@@ -56,7 +56,12 @@ The detector path is a file system path to the wakeword detection TF-Lite model.
 ##### rms-alpha
 This is the rate parameter of the EMA used to normalize the the audio signal to the running RMS energy. A higher rate allows normalization to respond more quickly to changes in signal energy, while a lower rate reduces noise in the RMS value. Note that the RMS energy is only calculated for voiced audio (when the VAD is active).
 
-RMS normalization can be disabled by setting `rms-alpha` to 0. The default rate is 0.1.
+RMS normalization can be disabled by setting `rms-alpha` to 0, which is the default.
+
+##### pre-emphasis
+This value controls the [pre-emphasis](https://en.wikipedia.org/wiki/Emphasis_(telecommunications)) filter used to process the audio signal after RMS normalization. The filter is implemented as `x[i] = x[i] - p * x[i - 1]`, where `p` is the configured pre-emphasis weight. This filter removes any DC components from the signal and amplifies high frequency components.
+
+Pre-emphasis can be disabled by setting `pre-emphasis` to 0, which is the default.
 
 ##### vad-rise-delay
 This parameter sets the rising edge delay (in milliseconds) of the internal VAD used by the wakeword trigger. The rising edge delay is typically configured to 0, since the wakeword trigger sees a sliding window of audio.
