@@ -108,8 +108,6 @@ First, the wakeword trigger must determine whether there is active speech, since
 ###### Signal Processing
 In order to compute the mel spectrogram, the wakeword trigger must maintain a sliding window of audio samples (typically 25ms). The wakeword trigger then computes the amplitude STFT of this sliding window at each frame stride (typically 10ms, 512 FFT components, [hann](https://en.wikipedia.org/wiki/Hann_function) window). The STFT is then multiplied by the mel filterbank matrix to produce a single mel frame that typically contains 40 components for wakeword detection.
 
-These frames are then maintained in an asymmetric sliding window (typically 10 future frames and 30 past frames, creating a 40x40 matrix). The sliding window is then passed to the wakeword model during each frame stride to compute the keyword posteriors.
-
 #### For More Information
 * [speech processing for machine learning](https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html)
 * [hmm keyword spotting](https://pdfs.semanticscholar.org/5be1/67bb082b32242818b9107fab26070dfcd8d2.pdf)
